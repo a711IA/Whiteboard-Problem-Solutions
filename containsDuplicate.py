@@ -1,0 +1,14 @@
+def containsDuplicate(nums):
+    seen = set()
+
+    for num in nums:
+        if num in seen:
+            return True
+        seen.add(num)
+
+    return False
+
+
+if __name__ == "__main__":
+    print(containsDuplicate([1, 2, 3, 1]))
+    print(containsDuplicate([1, 2, 3, 4]))
